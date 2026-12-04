@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f6f2" />
+  <title>Restaurant Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Saffron and Stone home"><span class="brand-mark">S<span>•</span></span><span class="brand-copy">saffron<span>& stone</span></span></a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <button class="nav-link" data-view="admin" title="Admin login"><span class="nav-icon">▦</span><span>Admin login</span></button>
+        <button class="nav-link active" data-view="customer" title="Customer menu"><span class="nav-icon">⌂</span><span>Customer menu</span></button>
+      </nav>
+      <div class="sidebar-bottom"><div class="open-dot"></div><div><strong>Restaurant open</strong><span>Today · 11 am – 10 pm</span></div></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><div class="breadcrumb">Workspace <span>/</span> <strong id="crumb">Customer menu</strong></div><div class="top-actions"><span class="today-label" id="today"></span><button class="avatar" title="Restaurant manager">RM</button></div></header>
+      <section id="customer-view" class="view active">
+        <div class="hero"><div class="hero-copy"><div class="eyebrow"><span></span> FRESH FROM OUR KITCHEN</div><h1>A little more<br /><em>something delicious.</em></h1><p>Thoughtful ingredients, familiar favourites, and a table waiting just for you.</p><button class="primary-button" id="explore-menu">Explore the menu <span>↓</span></button></div><div class="hero-art"><div class="hero-image" role="img" aria-label="Freshly prepared pasta"></div><div class="hero-note"><span class="note-star">✳</span><span>Made with care<br /><strong>served with love</strong></span></div><div class="hero-stamp">EST.<br /><strong>2018</strong></div></div></div>
+        <div class="section-heading" id="menu-start"><div><div class="eyebrow muted">THE GOOD STUFF</div><h2>Our menu</h2></div><div class="menu-tools"><label class="search-box"><span>⌕</span><input id="menu-search" type="search" placeholder="Find a favourite" /></label><button class="cart-button" id="open-cart"><span>♧</span> Your order <b id="cart-count">0</b></button></div></div>
+        <div id="category-list" class="category-list"></div>
+        <div id="menu-grid" class="menu-grid"></div>
+        <div id="menu-state" class="state-message" hidden></div>
+        <button id="retry-menu" class="secondary-button retry-menu" type="button" hidden>Retry menu</button>
+      </section>
+      <section id="admin-view" class="view">
+        <div id="admin-login" class="login-wrap"><form id="admin-login-form" class="login-card"><div class="login-mark">S<span>•</span></div><div class="eyebrow muted">RESTAURANT MANAGEMENT</div><h1>Welcome back.</h1><p>Sign in to manage orders and your menu.</p><label>Email address<input id="login-email" type="email" autocomplete="username" required placeholder="you@example.com" /></label><label>Password<input id="login-password" type="password" autocomplete="current-password" required placeholder="Enter your password" /></label><div class="login-error" id="login-error" role="alert" hidden>That email or password doesn’t look right. Try again.</div><button class="primary-button full-button" type="submit">Sign in <span>→</span></button></form></div>
+        <div id="admin-content" hidden>
+        <div class="admin-title"><div><div class="eyebrow muted">YOUR RESTAURANT, AT A GLANCE</div><h1>Good morning.</h1><p>Here’s what’s happening at your restaurant today.</p></div><div class="admin-actions"><button class="secondary-button" id="refresh-admin">↻ &nbsp;Refresh data</button><button class="secondary-button logout-button" id="admin-logout">Sign out</button></div></div>
+        <div class="stats-grid"><article class="stat-card"><div class="stat-top"><span>ORDERS</span><span class="stat-icon peach">♧</span></div><div class="stat-value" id="stat-orders">—</div><div class="stat-caption">All received orders</div></article><article class="stat-card"><div class="stat-top"><span>PAID</span><span class="stat-icon green">✓</span></div><div class="stat-value" id="stat-paid">—</div><div class="stat-caption">Payments confirmed</div></article><article class="stat-card"><div class="stat-top"><span>MENU ITEMS</span><span class="stat-icon yellow">✳</span></div><div class="stat-value" id="stat-items">—</div><div class="stat-caption">Available on your menu</div></article><article class="stat-card"><div class="stat-top"><span>REVENUE</span><span class="stat-icon lilac">₹</span></div><div class="stat-value" id="stat-revenue">—</div><div class="stat-caption">From listed orders</div></article></div>
+        <div class="admin-columns"><section class="panel orders-panel"><div class="panel-heading"><div><h2>Recent orders</h2><p>Keep track of what’s coming in.</p></div><span class="live-chip"><i></i> LIVE</span></div><div class="table-wrap"><table><thead><tr><th>ORDER</th><th>ITEM</th><th>QTY</th><th>TOTAL</th><th>PAYMENT</th><th></th></tr></thead><tbody id="orders-body"></tbody></table></div><div id="orders-state" class="empty-table" hidden>No orders to show yet.</div></section>
+        <section class="panel inventory-panel"><div class="panel-heading"><div><h2>Menu & inventory</h2><p>Update prices, stock, and details.</p></div><div class="inventory-heading-actions"><span class="count-chip" id="inventory-count">0 items</span><button class="add-menu-item" id="add-item-button" type="button">+ Add item</button></div></div><div id="inventory-list" class="inventory-list"></div><div id="inventory-state" class="empty-table" hidden>Menu items will appear here.</div></section></div>
+        </div>
+      </section>
+      <footer class="footer"><span>Made for good food & good company</span><span>SAFFRON & STONE &nbsp;·&nbsp; RESTAURANT MANAGEMENT</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal-backdrop" id="cart-modal" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="cart-title"><button class="modal-close" data-close="cart-modal" aria-label="Close">×</button><div class="eyebrow muted">A GOOD CHOICE</div><h2 id="cart-title">Your order</h2><div id="cart-lines"></div><div class="cart-total"><span>Total</span><strong id="cart-total">₹0</strong></div><button class="primary-button full-button" id="place-order">Place order <span>→</span></button><button class="continue-shopping" id="continue-shopping" type="button" hidden>Continue browsing</button><p class="modal-footnote">Payment can be confirmed by the restaurant after your order.</p></section></div>
+  <div class="modal-backdrop" id="edit-modal" hidden><section class="modal edit-modal" role="dialog" aria-modal="true" aria-labelledby="edit-title"><button class="modal-close" data-close="edit-modal" aria-label="Close">×</button><div class="eyebrow muted">KEEP THINGS CURRENT</div><h2 id="edit-title">Edit menu item</h2><form id="edit-form"><input type="hidden" id="edit-id"/><label>Item name<input id="edit-name" required /></label><div class="form-row"><label>Price (₹)<input id="edit-price" type="number" min="0" step="0.01" required /></label><label>Stock<input id="edit-stock" type="number" min="0" step="1" required /></label></div><label>Image URL<input id="edit-image" type="url" placeholder="https://…" /></label><button class="primary-button full-button" type="submit">Save changes <span>→</span></button></form></section></div>
+  <script src="app.js?v=5"></script>
+</body>
+</html>
+
+
