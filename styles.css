@@ -103,3 +103,11 @@ tbody td{font-size:13px;color:#3c3e37}
 .footer{font-size:10px;color:#696b62}
 @media(max-width:760px){.hero h1{font-size:34px}.hero-copy p{font-size:12px}.section-heading h2{font-size:27px}.food-name{font-size:16px}.food-description{font-size:12px;min-height:35px}.admin-title h1{font-size:34px}.panel h2{font-size:20px}}
 @media(max-width:430px){body{font-size:15px}.main-area{padding-left:12px;padding-right:12px}.hero h1{font-size:27px}.hero-copy p{font-size:10px;line-height:1.5}.eyebrow,.side-label{font-size:9px}.section-heading h2{font-size:25px}.search-box input{font-size:12px}.cart-button{font-size:11px}.category-chip{font-size:11px;padding:8px 12px}.food-image{height:100px}.food-info{padding:9px}.food-name{font-size:14px}.food-description{font-size:11px;min-height:33px}.food-price{font-size:13px}.add-button{width:32px;height:32px}.stat-top{font-size:9px}.stat-value{font-size:29px}.stat-caption{font-size:11px}.panel-heading p{font-size:11px}.inventory-name{font-size:14px}.inventory-meta{font-size:11px}}
+
+/* Larger hero food photograph */
+.hero{min-height:330px}
+.hero-art{min-height:330px}
+.hero-image{width:310px;height:310px;top:8px;right:24px;background-image:url('https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_400/RX_THUMBNAIL/IMAGES/VENDOR/2026/2/20/07926d90-610f-40f9-9944-304274e9fcf5_533361.jpg');background-position:center;background-size:cover}
+@media(max-width:1100px){.hero{min-height:315px}.hero-art{min-height:315px}.hero-image{width:285px;height:285px;top:12px;right:12px}}
+@media(max-width:760px){.hero{min-height:260px}.hero-art{min-height:260px}.hero-image{width:215px;height:215px;top:24px;right:0}}
+@media(max-width:430px){.hero{min-height:225px}.hero-art{min-height:225px}.hero-image{width:160px;height:160px;top:33px;right:0}}
