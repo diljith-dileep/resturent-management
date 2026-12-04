@@ -121,3 +121,44 @@ tbody td{font-size:13px;color:#3c3e37}
 @media(max-width:1100px){.hero-image{width:min(34vw,310px);height:min(34vw,310px);right:4%}}
 @media(max-width:760px){.hero{height:50vh;min-height:0;max-height:none}.hero-art{height:100%;min-height:0}.hero-image{width:min(38vw,235px);height:min(38vw,235px);top:50%;right:1%;transform:translateY(-50%)}.hero-note{right:0;bottom:5%}}
 @media(max-width:430px){.hero{height:50vh;min-height:0;max-height:none}.hero-copy{padding-left:15px;padding-top:16px;padding-bottom:16px}.hero-art{height:100%;min-height:0}.hero-image{width:min(40vw,155px);height:min(40vw,155px);top:50%;right:0;transform:translateY(-50%)}.hero-note{right:0;bottom:4%;padding:7px;font-size:8px}}
+
+/* Larger type across customer and admin screens */
+body{font-size:17px;line-height:1.65}
+.side-label,.eyebrow{font-size:12px}
+.nav-link{font-size:15px}
+.topbar,.today-label{font-size:13px}
+.hero h1{font-size:clamp(34px,3.5vw,49px)}
+.hero-copy p,.admin-title p{font-size:16px;line-height:1.65}
+.primary-button,.cart-button,.secondary-button{font-size:14px}
+.section-heading h2{font-size:32px}
+.search-box input{font-size:15px}
+.category-chip{font-size:14px;padding:10px 16px}
+.food-tag{font-size:11px}
+.food-name{font-size:19px}
+.food-description{font-size:14px;line-height:1.55;min-height:44px}
+.food-price{font-size:17px}
+.add-button{width:38px;height:38px;font-size:22px}
+.state-message,.empty-table{font-size:15px}
+.admin-title h1{font-size:42px}
+.stat-top{font-size:12px}
+.stat-value{font-size:36px}
+.stat-caption{font-size:13px}
+.panel h2{font-size:23px}
+.panel-heading p{font-size:14px}
+thead th{font-size:12px}
+tbody td{font-size:14px}
+.status-select{font-size:13px}
+.inventory-name{font-size:17px}
+.inventory-meta{font-size:13px}
+.edit-item{font-size:13px}
+.login-card h1{font-size:34px}
+.login-card>p,.login-card label,.edit-modal label{font-size:15px}
+.login-card input,.edit-modal input{font-size:15px;height:46px}
+.login-error{font-size:14px}
+.modal h2{font-size:30px}
+.cart-line-name{font-size:18px}
+.cart-line-sub,.modal-footnote{font-size:13px}
+.quantity-control span,.cart-total{font-size:16px}
+.footer{font-size:11px}
+@media(max-width:760px){.hero h1{font-size:clamp(28px,5vw,36px)}.hero-copy p{font-size:13px}.section-heading h2{font-size:29px}.food-name{font-size:17px}.food-description{font-size:13px;min-height:40px}.admin-title h1{font-size:36px}.panel h2{font-size:21px}}
+@media(max-width:430px){body{font-size:16px}.side-label,.eyebrow{font-size:9px}.nav-link{font-size:12px}.topbar{font-size:11px}.hero h1{font-size:clamp(24px,7vw,29px)}.hero-copy p{font-size:10px}.primary-button,.cart-button,.secondary-button{font-size:12px}.section-heading h2{font-size:26px}.search-box input{font-size:13px}.category-chip{font-size:12px;padding:8px 12px}.food-name{font-size:15px}.food-description{font-size:12px;min-height:36px}.food-price{font-size:14px}.stat-top{font-size:10px}.stat-value{font-size:31px}.stat-caption{font-size:12px}.panel h2{font-size:19px}.panel-heading p{font-size:12px}.inventory-name{font-size:15px}.inventory-meta{font-size:12px}.footer{font-size:10px}}
