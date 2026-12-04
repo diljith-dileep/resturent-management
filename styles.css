@@ -111,3 +111,13 @@ tbody td{font-size:13px;color:#3c3e37}
 @media(max-width:1100px){.hero{min-height:315px}.hero-art{min-height:315px}.hero-image{width:285px;height:285px;top:12px;right:12px}}
 @media(max-width:760px){.hero{min-height:260px}.hero-art{min-height:260px}.hero-image{width:215px;height:215px;top:24px;right:0}}
 @media(max-width:430px){.hero{min-height:225px}.hero-art{min-height:225px}.hero-image{width:160px;height:160px;top:33px;right:0}}
+
+/* Half-viewport hero banner */
+.hero{height:50vh;min-height:0;max-height:none;align-items:center}
+.hero-copy{padding-top:24px;padding-bottom:24px}
+.hero-art{height:100%;min-height:0}
+.hero-image{width:min(32vw,360px);height:min(32vw,360px);top:50%;right:7%;transform:translateY(-50%)}
+.hero-note{bottom:7%;right:2%}
+@media(max-width:1100px){.hero-image{width:min(34vw,310px);height:min(34vw,310px);right:4%}}
+@media(max-width:760px){.hero{height:50vh;min-height:0;max-height:none}.hero-art{height:100%;min-height:0}.hero-image{width:min(38vw,235px);height:min(38vw,235px);top:50%;right:1%;transform:translateY(-50%)}.hero-note{right:0;bottom:5%}}
+@media(max-width:430px){.hero{height:50vh;min-height:0;max-height:none}.hero-copy{padding-left:15px;padding-top:16px;padding-bottom:16px}.hero-art{height:100%;min-height:0}.hero-image{width:min(40vw,155px);height:min(40vw,155px);top:50%;right:0;transform:translateY(-50%)}.hero-note{right:0;bottom:4%;padding:7px;font-size:8px}}
